@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "739569297162",
+    "project_id": "uac-noto",
+    "storage_bucket": "uac-noto.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:739569297162:android:ef8acba4b20ed8bb1c3cf3",
+        "android_client_info": {
+          "package_name": "com.example.united_accredited_company_driver_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCx4LBQgFg_qjhP7-xRCaQnywTpS0YSkQo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:739569297162:android:b73ac6ebe4a403881c3cf3",
+        "android_client_info": {
+          "package_name": "com.example.united_accredited_company_manager_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCx4LBQgFg_qjhP7-xRCaQnywTpS0YSkQo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:739569297162:android:6391a004cd043ee11c3cf3",
+        "android_client_info": {
+          "package_name": "com.example.united_accredited_company_supervisor_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCx4LBQgFg_qjhP7-xRCaQnywTpS0YSkQo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
